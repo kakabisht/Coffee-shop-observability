@@ -24,7 +24,7 @@ The screenshots below show one local run of the coffee shop demo and its telemet
 
 ### Architecture
 
-![Coffee shop observability architecture](docs/images/coffee-shop-architecture.png)
+![Coffee shop observability architecture](docs/images/architecture.png)
 
 ### Distributed traces in Jaeger
 
